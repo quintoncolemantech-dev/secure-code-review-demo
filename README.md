@@ -2,7 +2,11 @@
 
 A small, synthetic caregiver-records service showing a real class of bug (OWASP A01: Broken Access Control), how I found it with an AI-assisted review, and how I proved the fix with tests.
 
-**Portfolio demo:** [add your video link]
+[![tests](https://github.com/quintoncolemantech-dev/secure-code-review-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/quintoncolemantech-dev/secure-code-review-demo/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
+![The access-control fix and the 5 tests that prove it](docs/demo.gif)
+
+*The access-control fix and the 5 tests that prove it. Recorded from real runs of this code.*
 
 ## The problem
 In a caregiver health app, any signed-in caregiver could read any patient's record by changing the record ID. Access-control bugs like this are easy to miss in manual review.
